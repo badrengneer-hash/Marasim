@@ -1,0 +1,6 @@
+{
+  "name": "مراسيم | منصة إدارة قاعات الأعراس والمناسبات",
+  "description": "منصة SaaS عربية متكاملة لإدارة قاعات الأعراس والمناسبات والفروع والحجوزات والعقود والدفعات والضمانات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
